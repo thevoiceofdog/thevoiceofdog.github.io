@@ -444,6 +444,23 @@
     "episodes": [
         {
             "episode_art": null,
+            "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/7c5060ab-bd61-45a7-ac3a-b9ce84eec8c7/18-My-Peaceful-Purgatory-by-Norman-Torchart-part-1-of-2.mp3",
+            "published_date": "2026-12-07T09:50:00.000Z",
+            "shownotes": "<p>[18+] <em>Sometimes sequestering oneself from the world may seem idyllic, but what happens when that peace is disrupted? What questions and feelings may arise? </em></p><p>Today\u2019s story is the first of two parts of \u201cMy Peaceful Purgatory\u201d by Norman Torchart, who is a persevering tiger releasing his second short story out into the world.</p><p>{{snippet-3}}</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
+            "slug": "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
+            "summary": null,
+            "tags": [
+                "check-tags",
+                "spooky",
+                "action/adventure",
+                "blood",
+                "by:norman-torchart",
+                "narrator:rob-macwolf"
+            ],
+            "title": "\u201cMy Peaceful Purgatory\u201d by Norman Torchart (part 1 of 2)"
+        },
+        {
+            "episode_art": null,
             "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/40af46dd-8548-475d-be4b-3365ae561ee9/18-A-Constellation-of-Black-on-Black-by-Alex-Vance-part-2-of-2.mp3",
             "published_date": "2026-11-30T09:50:00.000Z",
             "shownotes": "<p>[18+] <em>A solitary criminal without remorse or a reason to live meets a rebellious young noble who yearns for a wilder life. Their passion becomes a dangerous game, but whose life is it that hangs in the balance?</em></p><p>Today\u2019s story is the second and final part of <u><a href=\"https://sofurry.com/s/e5RR2x8m\" rel=\"noopener noreferrer\" target=\"_blank\">\u201cA Constellation of Black on Black\u201d</a></u> by <u><a href=\"https://bsky.app/profile/khaki.dog\" rel=\"noopener noreferrer\" target=\"_blank\">Alex Vance</a></u>, set in the world of Kyell Gold\u2019s novel \u201cVolle\u201d. Alex Vance\u2019s new novel \u201cGame of Life\u201d, co-written with your humble host, was recently published by Doppelfoxx Publishing, also as an audiobook.</p><p>Last time, Kenton, the carousing heir of Westermarch, who yearns to train as a spy, fell for a mysterious and dangerous stranger named Anxur.</p><p>Read by Khaki, your Faithful Fireside Companion.</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
@@ -14854,6 +14871,7 @@
             "the-whole-moon-by-k-c-shaw"
         ],
         "action/adventure": [
+            "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "from-the-sea-the-ghosts-by-alex-vance",
             "slingtail-and-taren-by-arcticmage-part-2-of-2",
             "spy-games-by-j-s-hawthorne-part-1-of-2",
@@ -15156,6 +15174,7 @@
             "going-both-ways-by-mikasiwolf-18"
         ],
         "blood": [
+            "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-2-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-1-of-2",
             "worlds-apart-by-misto-read-by-the-author-part-2-of-2",
@@ -16097,6 +16116,7 @@
             "18-dont-call-me-bee-by-norm-the-inadequate-cat"
         ],
         "by:norman-torchart": [
+            "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "18-last-chance-by-norman-torchart"
         ],
         "by:ocean-tigrox": [
@@ -16557,6 +16577,7 @@
             "confluence-by-ziegenbock-18"
         ],
         "check-tags": [
+            "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-2-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-1-of-2",
             "worlds-apart-by-misto-read-by-the-author-part-2-of-2",
@@ -19204,6 +19225,7 @@
             "neon-bruises-by-domus-vocis-part-1-of-2"
         ],
         "narrator:rob-macwolf": [
+            "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "have-you-considered-being-a-capybara-by-geo-holms",
             "18-wherefore-art-thou-by-puptree",
             "his-best-friend-stan-by-royce-day",
@@ -20645,6 +20667,7 @@
             "counter-culture-by-televassi"
         ],
         "spooky": [
+            "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "worlds-apart-by-misto-read-by-the-author-part-2-of-2",
             "worlds-apart-by-misto-read-by-the-author-part-1-of-2",
             "18-wherefore-art-thou-by-puptree",

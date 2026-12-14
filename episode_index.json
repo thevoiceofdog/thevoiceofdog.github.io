@@ -444,6 +444,24 @@
     "episodes": [
         {
             "episode_art": null,
+            "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/35e97ea3-0bba-46d4-a289-a7406784bd2c/18-My-Peaceful-Purgatory-by-Norman-Torchart-part-2-of-2.mp3",
+            "published_date": "2026-12-14T09:50:00.000Z",
+            "shownotes": "<p>[18+] <em>When faced with a seemingly insurmountable problem, sometimes the solution lies within yourself, and in those you hold dear. </em></p><p>Today\u2019s story is the first of two parts of \u201cMy Peaceful Purgatory\u201d by Norman Torchart, who is a persevering tiger releasing his second short story out into the world.</p><p>Last time, Vernon, a wolf living a quiet life in an abandoned home amidst an equally quiet forest, discovers an injured coyote named Fen. Upon taking him in and nursing him back to health, Vernon begins to ponder his situation and acquires a desire to return to society. It ends on a cliffhanger with the two attempting to do so, but finding themselves trapped within the forest.</p><p>{{snippet-3}}</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
+            "slug": "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
+            "summary": null,
+            "tags": [
+                "check-tags",
+                "horror",
+                "crime",
+                "historical",
+                "violence",
+                "by:norman-torchart",
+                "narrator:rob-macwolf"
+            ],
+            "title": "[18+] \u201cMy Peaceful Purgatory\u201d by Norman Torchart (part 2 of 2)"
+        },
+        {
+            "episode_art": null,
             "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/7c5060ab-bd61-45a7-ac3a-b9ce84eec8c7/18-My-Peaceful-Purgatory-by-Norman-Torchart-part-1-of-2.mp3",
             "published_date": "2026-12-07T09:50:00.000Z",
             "shownotes": "<p>[18+] <em>Sometimes sequestering oneself from the world may seem idyllic, but what happens when that peace is disrupted? What questions and feelings may arise? </em></p><p>Today\u2019s story is the first of two parts of \u201cMy Peaceful Purgatory\u201d by Norman Torchart, who is a persevering tiger releasing his second short story out into the world.</p><p>{{snippet-3}}</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
@@ -16116,6 +16134,7 @@
             "18-dont-call-me-bee-by-norm-the-inadequate-cat"
         ],
         "by:norman-torchart": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "18-last-chance-by-norman-torchart"
         ],
@@ -16577,6 +16596,7 @@
             "confluence-by-ziegenbock-18"
         ],
         "check-tags": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-2-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-1-of-2",
@@ -17169,6 +17189,7 @@
             "nudging-the-sky-by-utunu"
         ],
         "crime": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "switch-hitter-by-j-s-hawthorne-part-2-of-2",
             "switch-hitter-by-j-s-hawthorne-part-1-of-2",
             "18victor-tremblay-in-the-three-lakes-incident-by-pascal-farful-part-2-of-2",
@@ -18034,6 +18055,7 @@
             "let-them-have-cake-by-spottystuff"
         ],
         "historical": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "18-blow-in-the-dark-by-tempe-okun-read-by-kergiby",
             "switch-hitter-by-j-s-hawthorne-part-2-of-2",
             "switch-hitter-by-j-s-hawthorne-part-1-of-2",
@@ -18237,6 +18259,7 @@
             "bounty-hunter-uncle-by-domus-vocis"
         ],
         "horror": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "i-joined-a-cult-by-flash-kitterson",
             "the-old-mouse-of-dovershire-by-nenekiri-bookwyrm-read-by-carrizo-part-2-of-2",
             "the-old-mouse-of-dovershire-by-nenekiri-bookwyrm-read-by-carrizo-part-1-of-2",
@@ -19225,6 +19248,7 @@
             "neon-bruises-by-domus-vocis-part-1-of-2"
         ],
         "narrator:rob-macwolf": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "have-you-considered-being-a-capybara-by-geo-holms",
             "18-wherefore-art-thou-by-puptree",
@@ -20930,6 +20954,7 @@
             "flying-rat-by-dan-leinir-turthra-jensen"
         ],
         "violence": [
+            "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "18-blow-in-the-dark-by-tempe-okun-read-by-kergiby",
             "18-concert-movement-number-four-by-kandrel-part-1-of-2",
             "gemini-lunae-by-aelius",

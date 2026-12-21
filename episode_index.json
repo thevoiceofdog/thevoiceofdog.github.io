@@ -444,6 +444,24 @@
     "episodes": [
         {
             "episode_art": null,
+            "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/408a8fdf-5591-4220-b772-23b84a266126/Marian-Yule-by-Tempe-O-Kun.mp3",
+            "published_date": "2026-12-21T09:50:00.000Z",
+            "shownotes": "<p><em>Maid Marian prepares for the holidays, worried growing up will mean growing apart from her dearest friend. A preview for the Marian novel.</em></p><p>Today\u2019s story is \u201cYule\u201d (an excerpt of the upcoming novel <em>Marian)</em> by <u><a href=\"https://furplanet.com/shop/category.aspx?catid=219\" rel=\"noopener noreferrer\" target=\"_blank\">Tempe O'Kun</a></u>, who is the staff writer at Culturally F'd, and the writer of the Windfall and Sixes Wild series by <u><a href=\"https://furplanet.com/shop/category.aspx?catid=219\" rel=\"noopener noreferrer\" target=\"_blank\">FurPlanet Productions</a></u>, and you can find more of his stories on <u><a href=\"https://www.furaffinity.net/user/tempo321\" rel=\"noopener noreferrer\" target=\"_blank\">his FurAffinity</a></u> or <u><a href=\"https://tempo.sofurry.com/\" rel=\"noopener noreferrer\" target=\"_blank\">his SoFurry</a></u> account.</p><p>Read by Crimson Ruari, the Mountain Smith.</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
+            "slug": "marian-yule-by-tempe-okun-read-by-crimson",
+            "summary": null,
+            "tags": [
+                "check-tags",
+                "holiday",
+                "gothic",
+                "drama",
+                "medieval",
+                "by:tempe-o-kun",
+                "narrator:crimson-ruari"
+            ],
+            "title": "\u201cMarian: Yule\u201d by Tempe O'Kun (read by Crimson)"
+        },
+        {
+            "episode_art": null,
             "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/35e97ea3-0bba-46d4-a289-a7406784bd2c/18-My-Peaceful-Purgatory-by-Norman-Torchart-part-2-of-2.mp3",
             "published_date": "2026-12-14T09:50:00.000Z",
             "shownotes": "<p>[18+] <em>When faced with a seemingly insurmountable problem, sometimes the solution lies within yourself, and in those you hold dear. </em></p><p>Today\u2019s story is the first of two parts of \u201cMy Peaceful Purgatory\u201d by Norman Torchart, who is a persevering tiger releasing his second short story out into the world.</p><p>Last time, Vernon, a wolf living a quiet life in an abandoned home amidst an equally quiet forest, discovers an injured coyote named Fen. Upon taking him in and nursing him back to health, Vernon begins to ponder his situation and acquires a desire to return to society. It ends on a cliffhanger with the two attempting to do so, but finding themselves trapped within the forest.</p><p>{{snippet-3}}</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
@@ -16466,6 +16484,7 @@
             "counter-culture-by-televassi"
         ],
         "by:tempe-o-kun": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "18-blow-in-the-dark-by-tempe-okun-read-by-kergiby",
             "with-all-faults-by-tempe-okun"
         ],
@@ -16596,6 +16615,7 @@
             "confluence-by-ziegenbock-18"
         ],
         "check-tags": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-2-of-2",
@@ -17285,6 +17305,7 @@
             "faju-by-tiberiusrings-fruitz"
         ],
         "drama": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-2-of-2",
             "18-a-constellation-of-black-on-black-by-alex-vance-part-1-of-2",
             "worlds-apart-by-misto-read-by-the-author-part-2-of-2",
@@ -18027,6 +18048,7 @@
             "kenyak-s-saga-by-mikasiwolf-part-2-of-2"
         ],
         "gothic": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "switch-hitter-by-j-s-hawthorne-part-2-of-2",
             "switch-hitter-by-j-s-hawthorne-part-1-of-2",
             "18-good-bones-by-galen-lk-part-2-of-2",
@@ -18216,6 +18238,7 @@
             "gibbous-moon-waning-by-altivo-overo"
         ],
         "holiday": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "not-to-this-retreat-of-mine-by-rob-macwolf",
             "winterwreath-by-j-s-hawthorne",
             "solstice-gifts-by-royce-day",
@@ -18595,6 +18618,7 @@
             "the-last-journey-of-theodore-vulcek-leader-beloved-husband-and-pack-brother-by-rob-macwolf-18"
         ],
         "medieval": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "worlds-apart-by-misto-read-by-the-author-part-2-of-2",
             "worlds-apart-by-misto-read-by-the-author-part-1-of-2",
             "not-to-this-retreat-of-mine-by-rob-macwolf",
@@ -18786,6 +18810,7 @@
             "awakening-by-aetherwolf76"
         ],
         "narrator:crimson-ruari": [
+            "marian-yule-by-tempe-okun-read-by-crimson",
             "king-of-pentacles-takes-knave-of-diamonds-by-rob-macwolf",
             "marian-a-rescue-from-latin-by-tempe-okun-part-2-of-2-read-by-crimson-ruari",
             "marian-a-rescue-from-latin-by-tempe-okun-part-1-of-2-read-by-crimson-ruari",

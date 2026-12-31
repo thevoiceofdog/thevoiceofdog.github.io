@@ -445,6 +445,20 @@
     "episodes": [
         {
             "episode_art": null,
+            "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/94e9d165-d79d-417d-8fab-d6897254b912/Where-Stories-Are-Told-2026-by-The-Friends-of-the-Fireplace.mp3",
+            "published_date": "2026-12-31T09:50:00.000Z",
+            "shownotes": "<p><em>For new years, a traditional song, because the only way for something to become a tradition is for someone to decide to make it one.</em></p><p>Today we present \u201c<u><a href=\"https://thevoice.dog/episode/where-stories-are-told-by-khaki-and-friends/\" rel=\"noopener noreferrer\" target=\"_blank\">Where Stories Are Told</a></u>\u201d a traditional song by The Friends of the Fireplace, some old acquaintances whose work you may have heard, and which should never be forgot.</p><p>{{snippet-3}}</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
+            "slug": "where-stories-are-told-a-song-by-the-friends-of-the-fireplace",
+            "summary": null,
+            "tags": [
+                "check-tags",
+                "by:the-friends-of-the-fireplace",
+                "narrator:rob-macwolf"
+            ],
+            "title": "\u201cWhere Stories Are Told\u201d (2006,) a song by The Friends of the Fireplace"
+        },
+        {
+            "episode_art": null,
             "media_url": "https://chtbl.com/track/E29313/podcasts.captivate.fm/media/5084dc42-710b-4f09-83ed-d8fcd6300023/Sonatenabend-by-Ritter.mp3",
             "published_date": "2026-12-28T09:50:00.000Z",
             "shownotes": "<p><em>Music is the best refuge from real life, but what if you're onstage? Surely this 'sonata evening' won't remind you of anything at all.</em></p><p>Today\u2019s story is \u201cSonatenabend\u201d by Ritter, a musical retriever with a passion for literature. You can find more of his stories, including the Loom of Hours story cycle, on <u><a href=\"https://archiveofourown.org/users/ritter_reiter\" rel=\"noopener noreferrer\" target=\"_blank\">AO3</a></u>.</p><p>Read by Apollo Brightflank, who Still Returns to the Prairie.</p><p>{{snippet-4}}</p><p>{{d-episode-link}}</p>",
@@ -16522,6 +16536,9 @@
             "puplift-a-dogs-guide-to-space-chapter-1-by-tempe-okun-read-by-the-author",
             "robin-hood-and-her-valkyrie-by-tempo"
         ],
+        "by:the-friends-of-the-fireplace": [
+            "where-stories-are-told-a-song-by-the-friends-of-the-fireplace"
+        ],
         "by:thomas-faux-steele": [
             "the-satraps-mark-by-thomas-faux-steele-part-2-of-2",
             "the-satraps-mark-by-thomas-faux-steele-part-1-of-2",
@@ -16635,6 +16652,7 @@
             "confluence-by-ziegenbock-18"
         ],
         "check-tags": [
+            "where-stories-are-told-a-song-by-the-friends-of-the-fireplace",
             "sonatenabend-by-ritter",
             "marian-yule-by-tempe-okun-read-by-crimson",
             "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
@@ -19298,6 +19316,7 @@
             "neon-bruises-by-domus-vocis-part-1-of-2"
         ],
         "narrator:rob-macwolf": [
+            "where-stories-are-told-a-song-by-the-friends-of-the-fireplace",
             "my-peaceful-purgatory-by-norman-torchart-part-2-of-2",
             "my-peaceful-purgatory-by-norman-torchart-part-1-of-2",
             "have-you-considered-being-a-capybara-by-geo-holms",
